@@ -3,7 +3,7 @@ name = "quickstart-fastapi"
 version = "0.0.0"
 requires-python = ">=3.10"
 dependencies = [
-    "fastapi>=0.115.0",
+    "fastapi>=0.165.1",
     "uvicorn[standard]>=0.32.0",
     "pydantic>=2.10.0",
     "genkit>=0.6.0,<0.10.0",
