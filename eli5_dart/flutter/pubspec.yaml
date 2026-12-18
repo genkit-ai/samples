@@ -38,7 +38,7 @@ dependencies:
   schemantic: ^0.1.0
   image_picker: ^1.2.0
   shared_preferences: ^2.5.3
-  camera: ^0.11.2
+  camera: ^0.12.2
   camera_web: ^0.3.5
 
 dev_dependencies:
